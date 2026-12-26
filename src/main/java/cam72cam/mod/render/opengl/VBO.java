@@ -16,7 +16,7 @@ import org.lwjgl.opengl.GL11;
 import org.lwjgl.opengl.GL15;
 
 import cam72cam.mod.event.ClientEvents;
-import cam72cam.mod.model.obj.VertexBuffer;
+import cam72cam.mod.model.util.VertexBuffer;
 import cam72cam.mod.util.With;
 import net.minecraft.client.renderer.GLAllocation;
 
